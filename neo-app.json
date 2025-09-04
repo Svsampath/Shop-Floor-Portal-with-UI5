@@ -1,0 +1,42 @@
+{
+  "welcomeFile": "/webapp/index.html",
+  "routes": [
+    {
+      "path": "/resources",
+      "target": {
+        "type": "service",
+        "name": "sapui5",
+        "entryPath": "/resources"
+      },
+      "description": "SAPUI5 Resources"
+    },
+    {
+      "path": "/test-resources",
+      "target": {
+        "type": "service",
+        "name": "sapui5",
+        "entryPath": "/test-resources"
+      },
+      "description": "SAPUI5 Test Resources"
+    },
+    {
+      "path": "/sap/opu/odata",
+      "target": {
+        "type": "destination",
+        "name": "L25",
+        "entryPath": "/sap/opu/odata"
+      },
+      "description": "L25"
+    },
+    {
+      "path": "/proxy",
+      "target": {
+        "type": "destination",
+        "name": "SAP_BACKEND",
+        "entryPath": "/sap/opu/odata/SAP/ZSAM_SHOPFLOOR1_SRV"
+      },
+      "description": "SAP Backend Proxy"
+    }
+  ],
+  "sendWelcomeFileRedirect": true
+}

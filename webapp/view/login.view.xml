@@ -1,0 +1,26 @@
+<mvc:View
+	controllerName="SHOP_FLOOR_PORTAL.controller.Login"
+	xmlns:mvc="sap.ui.core.mvc"
+	displayBlock="true"
+	xmlns="sap.m">
+	<App id="app">
+		<pages>
+			<Page title="Shop Floor Portal Login" showNavButton="false">
+				<content>
+					<VBox class="sapUiMediumMargin" alignItems="Center" justifyContent="Center">
+						<Title text="Login to Shop Floor Portal" level="H2" class="sapUiLargeMarginBottom"/>
+						<VBox width="300px" class="sapUiMediumMargin">
+							<Label text="Plant ID:" class="sapUiSmallMarginBottom"/>
+							<Input id="plantIdInput" value="" placeholder="Enter Plant ID" class="sapUiMediumMarginBottom"/>
+							
+							<Label text="Password:" class="sapUiSmallMarginBottom"/>
+							<Input id="passwordInput" type="Password" value="" placeholder="Enter Password" class="sapUiMediumMarginBottom"/>
+							
+							<Button text="Login" press="onLoginPress" type="Emphasized" width="100%" class="sapUiMediumMarginTop"/>
+						</VBox>
+					</VBox>
+				</content>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>

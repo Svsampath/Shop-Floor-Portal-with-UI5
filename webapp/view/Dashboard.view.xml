@@ -1,0 +1,50 @@
+<mvc:View
+	controllerName="SHOP_FLOOR_PORTAL.controller.Dashboard"
+	xmlns:mvc="sap.ui.core.mvc"
+	displayBlock="true"
+	xmlns="sap.m"
+	xmlns:f="sap.f">
+	
+	<Page title="Shop Floor Portal Dashboard" showNavButton="false">
+	
+		<customHeader>
+			<Bar>
+				<contentLeft>
+					<Title text="Shop Floor Portal Dashboard"/>
+				</contentLeft>
+				<contentRight>
+					<Button text="Logout" press="onLogoutPress" icon="sap-icon://log" type="Transparent"/>
+				</contentRight>
+			</Bar>
+		</customHeader>
+		
+		<content>
+			<VBox class="sapUiContentPadding" justifyContent="Center" alignItems="Center">
+				
+				<Title text="Dashboard" level="H2" class="sapUiSmallMarginBottom"/>
+				
+				<HBox justifyContent="Center" alignItems="Center" class="sapUiMediumMarginTop">
+					<StandardTile
+						title="Planning Orders"
+						info="Orders: {appState>/planningCount}"
+						infoState="Success"
+						press="onPlanningTilePress"
+						icon="sap-icon://calendar"
+						width="250px"
+						height="150px"
+						class="sapUiMediumMarginEnd"/>
+
+					<StandardTile
+						title="Production Orders"
+						info="Orders: {appState>/productionCount}"
+						infoState="Warning"
+						press="onProductionTilePress"
+						icon="sap-icon://factory"
+						width="250px"
+						height="150px"/>
+				</HBox>
+			</VBox>
+		</content>
+		
+	</Page>
+</mvc:View>

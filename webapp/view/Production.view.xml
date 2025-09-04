@@ -1,0 +1,73 @@
+<mvc:View
+	controllerName="SHOP_FLOOR_PORTAL.controller.Production"
+	xmlns:mvc="sap.ui.core.mvc"
+	displayBlock="true"
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core">
+	<Page title="Production Orders" showNavButton="true" navButtonPress="onNavBack">
+		<content>
+			<VBox class="sapUiMediumMargin">
+				<Panel headerText="Filter Options" expandable="true" expanded="true" class="sapUiMediumMarginBottom">
+					<content>
+						<HBox alignItems="Center" class="sapUiSmallMargin">
+							<Label text="Month:" class="sapUiSmallMarginEnd"/>
+							<Select id="monthSelect" selectedKey="" width="150px" class="sapUiSmallMarginEnd">
+								<core:Item key="" text="All Months"/>
+								<core:Item key="01" text="January"/>
+								<core:Item key="02" text="February"/>
+								<core:Item key="03" text="March"/>
+								<core:Item key="04" text="April"/>
+								<core:Item key="05" text="May"/>
+								<core:Item key="06" text="June"/>
+								<core:Item key="07" text="July"/>
+								<core:Item key="08" text="August"/>
+								<core:Item key="09" text="September"/>
+								<core:Item key="10" text="October"/>
+								<core:Item key="11" text="November"/>
+								<core:Item key="12" text="December"/>
+							</Select>
+							
+							<Label text="Year:" class="sapUiSmallMarginEnd"/>
+							<Select id="yearSelect" selectedKey="" width="150px" class="sapUiSmallMarginEnd">
+								<core:Item key="" text="All Years"/>
+								<core:Item key="2023" text="2023"/>
+								<core:Item key="2024" text="2024"/>
+								<core:Item key="2025" text="2025"/>
+								<core:Item key="2026" text="2026"/>
+							</Select>
+							
+							<Button text="Apply Filter" press="onApplyFilter" type="Emphasized" class="sapUiSmallMarginBegin"/>
+							<Button text="Clear Filter" press="onClearFilter" class="sapUiTinyMarginBegin"/>
+						</HBox>
+					</content>
+				</Panel>
+				
+				<Table id="productionTable" 
+					   growing="true"
+					   growingThreshold="10"
+					   mode="None"
+					   busyIndicatorDelay="100">
+					<headerToolbar>
+						<Toolbar>
+							<Title text="Production Orders" level="H3"/>
+							<ToolbarSpacer/>
+							<Text text="Total: {appState>/filteredProductionCount} orders"/>
+							<Button icon="sap-icon://refresh" press="onRefreshData" tooltip="Refresh Data"/>
+						</Toolbar>
+					</headerToolbar>
+					<columns>
+						<Column width="100px"><Text text="Order Number"/></Column>
+						<Column width="80px"><Text text="Order Type"/></Column>
+						<Column width="150px"><Text text="Description"/></Column>
+						<Column width="140px"><Text text="Start Date"/></Column>
+						<Column width="140px"><Text text="End Date"/></Column>
+						<Column width="100px"><Text text="Quantity"/></Column>
+						<Column width="80px"><Text text="Status"/></Column>
+						<Column width="100px"><Text text="Created By"/></Column>
+						<Column width="100px"><Text text="Order Count"/></Column>
+					</columns>
+				</Table>
+			</VBox>
+		</content>
+	</Page>
+</mvc:View>
